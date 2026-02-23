@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolução de Enfermagem - Novo Registro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+      .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #0056b3;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+      .section {
+            margin-bottom: 25px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+      .section:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+        textarea {
+            width: 100%;
+            min-height: 200px;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1em;
+            resize: vertical;
+            box-sizing: border-box; /* Para incluir padding e border no width */
+        }
+      .btn {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            margin-right: 10px; /* Espaçamento entre botões */
+        }
+      .btn:hover {
+            background-color: #218838;
+        }
+      .btn-secondary {
+            background-color: #007bff;
+        }
+      .btn-secondary:hover {
+            background-color: #0056b3;
+        }
+      .patient-info {
+            background-color: #e9f7ef;
+            border: 1px solid #d4edda;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+      .patient-info strong {
+            color: #155724;
+        }
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1em;
+            background-color: #fff;
+            margin-bottom: 15px;
+        }
+      .final-evolution {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px dashed #ccc;
+            display: none; /* Esconde esta seção inicialmente */
+        }
+      .final-evolution textarea {
+            min-height: 350px; /* Mais alto para a evolução final */
+            font-family: 'Courier New', Courier, monospace; /* Fonte mais padrão para textos médicos */
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Novo Registro de Evolução de Enfermagem</h1>
+
+        <div class="patient-info">
+            <p><strong>Paciente:</strong> Maria Silva</p>
+            <p><strong>ID do Paciente:</strong> 12345</p>
+        </div>
+
+        <div class="section" id="anotacao-base-section">
+            <label for="anotacao-base">Anotação Base de Evolução:</label>
+            <textarea id="anotacao-base">
+- [HORA ATUAL] h - Em visita em leito, realizo metas internacionais 01,02,03,05 e 06, paciente em leito decúbito elevado a 45º, com grades elevadas cama baixa, rodas travadas, em uso pulseira de identificação, risco de queda e alergia íntegra e legível, sem sedação. Glasglow [Preencher ou Selecionar]. pupilas isocóricas fotoreagentes. Acompanhante [Preencher] e cuidadora [Preencher]. Hemodinamicamente instável [Sim/Não], sem drogas vasoativas [Sim/Não], calma e afebril. AC: BRFN 2t S/S confortável no momento em mascara reservatorio. AP: murmúrios vesiculares presentes sem RA. Sem faces álgicas com medicação de morfina em bomba de infusão contínua e midazolan em bomba de infusão contínua. Segue hidratada, hicorada, responsivo, afebril. Mantendo AVP em MSD jelco 22 datado 14/01/2025 sem sinais flogísticos com película limpa e seca, pele íntegra. ABD flácido, plano e indolor a palpação, RHA+, diurese em fralda. Evacuação ausente no momento, refere DUE 13/01/2025. MMII com edemas discretos, godet ++/+++. Dieta branda sem aceitação. Deixo campainha próximo ao paciente, oriento o mesmo a solicitar a enfermagem sempre que necessário, segue aos cuidados da equipe multiprofissional.
+# Orientação de Enfermagem:
+- Aplicar metas internacionais
+- Fazer desinfecção do clave com swab antes da administração medicamentosa,
+- Permeabilizar após com solução fisiológica em forma de turbilhonamento.
+- Manter grades e decúbito elevados
+- Equipe de enfermagem a disposição
+- Foi orientada quanto a importância da mudança de decúbito
+- Realizar higienização das mãos nos cinco momentos;
+- Manter grades elevadas com decúbito > 30º;
+- Manter pulseira de identificação branca e vermelha e roxa se alergia;
+- Intensificar e estimular higiene oral;
+- Manter cabeceira elevada 45º;
+- Realizar descompressão de região sacra e calcânea;
+- Realizar dupla checagem de medicações de alta vigilância;
+- Prevenção de risco de queda com ronda preventiva 4 h;
+- Suporte clínico;
+- Comunicar alterações de SSVV.
+            </textarea>
+        </div>
+
+        <div class="section" id="fluxograma-section">
+            <label for="queixa-principal">Iniciar Fluxograma - Queixa Principal/Problema Foco:</label>
+            <select id="queixa-principal">
+                <option value="">Selecione uma Queixa/Problema</option>
+                <option value="dor-aguda">Dor Aguda</option>
+                <option value="dispneia">Dispneia</option>
+                <option value="febre">Febre</option>
+                <option value="lesao-pressao">Lesão por Pressão</option>
+                <option value="alteracao-consciencia">Alteração de Consciência</option>
+                <!-- Mais opções seriam adicionadas aqui -->
+            </select>
+            <button class="btn btn-secondary" onclick="iniciarFluxograma()">Continuar</button>
+        </div>
+
+        <!-- Nova Seção: Evolução Final Compilada -->
+        <div class="final-evolution" id="final-evolution-section">
+            <h2>Evolução de Enfermagem Final</h2>
+            <label for="evolucao-final-texto">Texto Compilado (Edite e Copie):</label>
+            <textarea id="evolucao-final-texto" readonly></textarea>
+            <button class="btn" onclick="copiarEvolucao()">Copiar</button>
+            <button class="btn btn-secondary" onclick="finalizarEvolucao()">Finalizar/Salvar</button>
+            <!-- Em um app real, aqui poderia ter um botão para "Compartilhar" que aciona as opções nativas do SO -->
+        </div>
+
+    </div>
+
+    <script>
+        // Função para preencher a hora atual no textarea inicial
+        window.onload = function() {
+            const now = new Date();
+            const hours = now.getHours().toString().padStart(2, '0');
+            const minutes = now.getMinutes().toString().padStart(2, '0');
+            const currentTime = `${hours}:${minutes}`;
+            const textarea = document.getElementById('anotacao-base');
+            textarea.value = textarea.value.replace('[HORA ATUAL]', currentTime);
+        };
+
+        function iniciarFluxograma() {
+            const queixaSelecionada = document.getElementById('queixa-principal').value;
+            if (queixaSelecionada) {
+                // Simula o fluxo. Em um app real, aqui o sistema carregaria as perguntas dinamicamente.
+                alert('Iniciando fluxograma para: ' + queixaSelecionada + '. (Imagine as próximas abas/perguntas aqui).');
+                
+                // Após o "fluxograma" ser preenchido, vamos simular a geração da evolução final
+                // Aqui você preencheria o texto final combinando a anotação base com as respostas do fluxograma.
+                gerarEvolucaoFinal(queixaSelecionada);
+
+                // Esconde a seção de iniciar fluxograma e mostra a final
+                document.getElementById('fluxograma-section').style.display = 'none';
+                document.getElementById('anotacao-base-section').style.display = 'none'; // Esconde também a base para focar no resultado
+                document.getElementById('final-evolution-section').style.display = 'block';
+
+            } else {
+                alert('Por favor, selecione uma queixa principal para iniciar o fluxograma.');
+            }
+        }
+
+        function gerarEvolucaoFinal(queixa) {
+            const anotacaoBase = document.getElementById('anotacao-base').value;
+            let textoFluxograma = "";
+
+            // Lógica de exemplo para adicionar texto do fluxograma (seria mais complexa em um app real)
+            if (queixa === "dor-aguda") {
+                textoFluxograma = `
+**Queixa Principal:** Dor Aguda.
+**Localização da Dor:** Abdominal, quadrante inferior direito.
+**Intensidade (0-10):** 7.
+**Tipo de Dor:** Pontada, intermitente.
+**Irradiação:** Não irradia.
+**Fatores de Melhora:** Posição fetal. **Piora:** Movimentação.
+**Intervenção Realizada:** Administrado Analgésico 'X' conforme prescrição.
+**Reavaliação:** Dor reduziu para 4/10 após 30 minutos. Paciente mais confortável.
+`;
+            } else if (queixa === "dispneia") {
+                textoFluxograma = `
+**Queixa Principal:** Dispneia.
+**Início:** Súbito, há 2 horas.
+**Características:** Dificuldade respiratória, tiragem intercostal.
+**Saturação O2:** 88% em ar ambiente.
+**Conduta:** Iniciado oxigenioterapia 5L/min em cateter nasal.
+**Reavaliação:** Saturação O2 94%, melhora da dispneia.
+`;
+            }
+            // Adicione mais blocos para outras queixas
+
+            const evolucaoFinal = anotacaoBase + "\n\n" + textoFluxograma;
+            document.getElementById('evolucao-final-texto').value = evolucaoFinal.trim();
+        }
+
+        function copiarEvolucao() {
+            const textareaFinal = document.getElementById('evolucao-final-texto');
+            textareaFinal.select(); // Seleciona todo o texto
+            textareaFinal.setSelectionRange(0, 99999); // Para mobile
+            document.execCommand('copy'); // Copia o texto para a área de transferência
+            alert('Evolução copiada para a área de transferência!');
+        }
+
+        function finalizarEvolucao() {
+            const evolucaoFinal = document.getElementById('evolucao-final-texto').value;
+            // Em um app real, aqui o texto seria enviado para o servidor, salvo no prontuário eletrônico, etc.
+            alert('Evolução finalizada e salva! (Simulação)');
+            // Poderia redirecionar ou limpar a tela para um novo registro
+            // location.reload(); 
+        }
+    </script>
+</body>
+</html>

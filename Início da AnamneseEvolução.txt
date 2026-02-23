@@ -1,0 +1,61 @@
+Início da Anamnese/Evolução:
+Você seleciona um paciente ou inicia uma nova "Evolução de Enfermagem".
+O app já te apresenta o campo para a "Anotação Base", que você pode pré-preencher com um modelo como o que você forneceu.
+Sua Anotação Base Integrada:
+
+[HORA ATUAL] h - Em visita em beira leito, realizado as metas internacionais 01,02,03,05 e 06, 
+
+paciente em leito decúbito elevado a 45º, com grades elevadas cama baixa, rodas travadas, em uso pulseira de identificação, risco de queda e alergia íntegra e legível,
+
+sem sedação. Glasglow [Preencher ou Selecionar]. pupilas [Tamanho: As pupilas podem ser mióticas (contraídas, pequenas), midriáticas (dilatadas, grandes) ou de tamanho normal.
+Forma: Geralmente são redondas, mas alterações podem ser observadas.
+Simetria (Isocoria/Anisocoria): Verifica-se se as duas pupilas têm o mesmo tamanho. Se forem simétricas, chamamos de isocóricas. Se forem de tamanhos diferentes, são anisocóricas, o que pode indicar algum problema neurológico.
+Reatividade à Luz: Avalia-se se as pupilas contraem quando expostas à luz (fotorreativas). A reação pode ser direta (a pupila iluminada contrai) e consensual (a pupila não iluminada também contrai). A falta de reação pode ser um sinal de alerta.
+Reação à Acomodação: Menos comum na avaliação rápida, mas as pupilas também contraem quando o paciente foca em um objeto próximo]. Acompanhante [Preencher se cuidadora ou familia]. Hemodinamicamente instável [Sim/Não], drogas vasoativas [Sim/Não], 
+
+AC: BRFN 2t S/S confortável no momento em mascara reservatorio.
+AP: murmúrios vesiculares presentes sem RA.
+Sem faces álgicas no momento da visita [ou algia score x/10].
+Segue hidratada, hicorada, responsivo, afebril. 
+Dispositivo [Cateteres Vasculares (Intravenosos): Usados para acesso à corrente sanguínea.
+Cateter Venoso Periférico: É o mais comum, inserido em veias de pequeno calibre, geralmente nas mãos ou antebraços, mas também pode ser nos pés ou, em bebês, na cabeça. Usado para medicamentos, hidratação e coleta de exames.
+Cateter Venoso Central (CVC): Acessa veias de grande calibre, mais perto do coração.
+Localizações comuns: Veia subclávia (abaixo da clavícula), veia jugular interna (no pescoço) ou veia femoral (na virilha).
+Cateter de Inserção Periférica Central (PICC): Inserido numa veia periférica (geralmente do braço, como a basílica ou cefálica), mas a ponta vai até uma veia central.
+Cateter de Hickman, Broviac ou Port-a-Cath: São cateteres de longa permanência, implantados sob a pele. O Port-a-Cath tem um pequeno reservatório que fica sob a pele, geralmente no tórax, e é acessado com uma agulha especial.
+Cateteres Urinários: Para drenagem de urina.
+Cateter Vesical de Demora (Sonda Foley): Inserido na uretra e chega até a bexiga. Tem um balão que é inflado para mantê-lo no lugar.
+Cateter Vesical Intermitente (Sonda de Alívio): Também vai pela uretra até a bexiga, mas é removido logo após a drenagem.
+Cateter Suprapúbico: Inserido cirurgicamente diretamente na bexiga, através da parede abdominal, acima do osso púbico.
+Cateteres Respiratórios/Aéreos: Para manejo das vias aéreas ou ventilação.
+Cateter de Aspiração: Pode ser inserido na traqueia (via tubo orotraqueal ou traqueostomia) ou nas narinas/boca para aspirar secreções.
+Tubo Orotraqueal ou Nasotraqueal: É um tipo de cateter maior, inserido pela boca ou nariz até a traqueia, para ventilação mecânica.
+Cânula de Traqueostomia: Inserida através de uma abertura cirúrgica no pescoço, diretamente na traqueia, para auxiliar na respiração.
+Cateteres Gastrointestinais:
+Sonda Nasogástrica/Orogástrica: Inserida pelo nariz (nasogástrica) ou boca (orogástrica) até o estômago. Usada para alimentação, administração de medicamentos ou drenagem gástrica.
+Sonda Nasoenteral: Vai pelo nariz, passa pelo estômago e chega ao intestino delgado (duodeno ou jejuno). Usada para alimentação prolongada.
+Gastrostomia/Jejunostomia: São tubos inseridos cirurgicamente no estômago (gastrostomia) ou jejuno (jejunostomia), através da parede abdominal. Usados para alimentação de longo prazo ou drenagem.
+Cateteres para Drenagem (Geral):
+Drenos Torácicos (Tubo de Tórax): Inserido no espaço pleural (entre o pulmão e a parede torácica) para drenar ar ou líquidos.
+Drenos Cirúrgicos: Colocados em locais de cirurgia para drenar fluidos, como sangues ou secreções. Existem vários tipos, como Penrose, Portovac, Jackson-Pratt] data da instalação dia/mês/ano [escala de maddox] sinais flogísticos com película [tegadern, chg, curativo oclusivo com gaze ou filme] limpa/suja  e seca/umida, pele íntegra/lesão. ABD [plano, arredondado (globoso), escavado (côncavo), distendido (inchado) ou protuberante] e [dolor/indolor] a palpação, RHA+, Evacuação [ausente/presente] no momento com diurese em [fralda/espôntanea]., DUE [dia/mês/ano]. MMII [com/sem] edemas, godet ++/+++. Dieta [branda/leve/geral/pastosa/liquida] aceitação [nula/parcial/total]. Deixo campainha próximo ao paciente, oriento o mesmo a solicitar a enfermagem sempre que necessário, segue aos cuidados da equipe multiprofissional.
+
+
+Edição e Adição: Essa anotação base pode ser editada livremente e complementada com observações específicas daquele momento, ou você pode ter campos pré-definidos para preencher (tipo "Horário da Evolução", "Condição Geral", etc.) que já se encaixariam nessa estrutura.
+Início do Fluxograma (Problema/Queixa Principal):
+Após a anotação base, você selecionaria a "Queixa Principal" ou "Problema Foco" (ex: "Dispneia", "Dor", "Alteração de Nível de Consciência").
+Essa seleção inicial é o gatilho para o fluxograma.
+Abas Adaptativas e Campos Guiados:
+Exemplo (Fluxo "Dor"):
+Aba 1: Caracterização da Dor: O app abre uma aba com campos específicos: "Localização", "Intensidade (escala 0-10)", "Tipo de Dor (queimação, pontada, peso)", "Irradiação", "Fatores de Melhora/Piora".
+Aba 2: Avaliação Sistêmica (Relacionada): Se o tipo de dor sugerir (ex: dor torácica), o app abre outra aba focada em "Cardiovascular" e "Respiratório", com perguntas como "Dispneia?", "Palpitações?", "Cianose?".
+Aba 3: Intervenções e Resultados: Após coletar os dados, uma nova aba pode surgir para registrar "Medicações Administradas", "Terapias Aplicadas (ex: calor/frio)", e "Reavaliação da Dor (pós-intervenção)".
+Regras da Empresa: O app estaria programado com a lógica da sua empresa: "Se dor no peito, obrigatoriamente perguntar sobre histórico cardíaco e pulmonar".
+Alerta de Padrão: Se você tentar finalizar a evolução sem preencher um campo obrigatório ou pular uma etapa crítica do protocolo, o app te avisaria.
+Integração com a Anotação Final:
+Todas as informações coletadas através do fluxograma adaptativo seriam compiladas e adicionadas à sua "Anotação Base", formando uma evolução de enfermagem completa, padronizada e com todos os detalhes importantes.
+Vantagens com sua Anotação Base:
+
+Padronização: A anotação base já garante que itens essenciais do plantão sejam registrados sempre.
+Eficiência: O fluxograma evita que você esqueça de perguntas importantes para cada situação específica.
+Coerência: O app garante que a anotação siga os "padrões aceitáveis" da sua empresa, reduzindo erros e variações indesejadas.
+Qualidade: A documentação fica mais rica e detalhada, facilitando a continuidade do cuidado.
